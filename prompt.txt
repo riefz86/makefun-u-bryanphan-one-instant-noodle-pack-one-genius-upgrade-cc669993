@@ -1,0 +1,15 @@
+Build a program (main.py) for the make.fun bounty "One Instant Noodle Pack,
+One Genius Upgrade" (slug u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993).
+
+Task: write ONE mouth-watering plain-text sentence describing the single best
+real-world upgrade to turn a packet of instant noodles into a restaurant-grade
+bowl. The sentence must be 1 to 180 characters, a single sentence, and commit
+to ONE clear upgrade (not a list of additions).
+
+The judge is a chef and food writer scoring on deliciousness, practicality,
+and vivid detail: the upgrade must sound mouth-watering, be a real-world
+ingredient or move a home cook could actually use, and use concrete sensory
+language (taste, smell, texture, sizzle, colour).
+
+The program must write that one sentence to /output/entry.txt, deterministically
+(the same text on every run).
